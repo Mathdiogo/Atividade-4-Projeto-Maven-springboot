@@ -1,0 +1,12 @@
+-------------------------------------------------------------------------------
+Test set: integracao.AlunoTest
+-------------------------------------------------------------------------------
+Tests run: 4, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 0.043 s <<< FAILURE! - in integracao.AlunoTest
+deveCreditarCursosQuandoMediaExatamenteSete  Time elapsed: 0.034 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <3> but was: <0>
+	at integracao.AlunoTest.deveCreditarCursosQuandoMediaExatamenteSete(AlunoServiceTest.java:39)
+
+deveCreditarCursosQuandoMediaAlta  Time elapsed: 0.001 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <3> but was: <0>
+	at integracao.AlunoTest.deveCreditarCursosQuandoMediaAlta(AlunoServiceTest.java:24)
+
